@@ -1,12 +1,12 @@
 **Setroubleshoot translations currently live in the following locations:**
 
-- vendors.zanata.redhat.com/project/view/setroubleshoot (proprietary)
+- https://vendors.zanata.redhat.com/project/view/setroubleshoot (proprietary)
   - contains translations for stable branch (RHEL) only
   - maintains only a few languages
   - updated only by RH localization effort (e.g https://bugzilla.redhat.com/show_bug.cgi?id=1481227)
   - therefore usually does not contain latest translations
 
-- fedora.zanata.org/project/view/setroubleshoot
+- https://fedora.zanata.org/project/view/setroubleshoot
   - contains translations for both stable (RHEL) and master (Fedora) branches
   - maintains large number of languages (several of which do not actually contain any translated strings)
   - updated by community and partially by RH localization effort (Updates from vendors.zanata are backported here, but not all strings match between "stable" and "master" branches)
