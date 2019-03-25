@@ -22,6 +22,7 @@
     $ git clone git@github.com:fedora-selinux/setroubleshoot.git
     $ cd setroubleshoot/framework
     ###Update Makefile
+    $ dnf install gtk2-devel dbus-glib-devel libnotify-devel dbus-devel
     $ ./autogen.sh
     ### Generate new potfile
     $ cd po
