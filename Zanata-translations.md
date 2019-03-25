@@ -22,7 +22,7 @@
     $ git clone git@github.com:fedora-selinux/setroubleshoot.git
     $ cd setroubleshoot/framework
     ###Update Makefile
-    $ dnf install dbus-glib-devel libnotify-devel dbus-devel gtk3 gtk3-devel
+    $ dnf install dbus-glib-devel libnotify-devel dbus-devel gtk3 gtk3-devel libcap-ng-devel
     $ ./autogen.sh
     ### Generate new potfile
     $ cd po
